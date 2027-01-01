@@ -1,0 +1,2 @@
+import { legalUpdated } from "@/lib/site";
+export default function AccountDeletion(){return <main className="legal-page wrap"><span className="eyebrow">LEGAL / DATA CONTROL</span><h1>حذف البيانات والحساب</h1><p className="legal-updated">آخر تحديث: {legalUpdated}</p><h2>حذف المشاريع</h2><p>يمكنك حذف كل مشروع من صفحة المنشئ.</p><h2>حذف الحساب</h2><p>حذف الحساب من الواجهة غير متوفر بعد، ويتم بطلب إلى مشغّل المنصة.</p><p className="legal-warning">لا تستخدم هذه الصفحة كإثبات لوجود نظام حذف حسابات خادمي؛ هذه الوظيفة غير موجودة في النسخة الحالية.</p></main>}

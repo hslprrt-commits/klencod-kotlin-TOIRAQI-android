@@ -1,0 +1,13 @@
+import Link from "next/link";
+const features = [
+  ["01", "مكان واحد لكل شيء", "أنشئ مشروعك وارجع له وعدّله باستمرار من نفس لوحة العمل."],
+  ["02", "ابدأ من وصفك", "اكتب فكرة مشروعك وحدد نوعه، ثم جهّز هيكله الأولي وواصل تطويره."],
+  ["03", "معاينة قبل النشر", "راجع شكل المشروع قبل اعتماد التغييرات أو تجهيز ملفات النشر."],
+];
+export default function Home() { return <main>
+  <section className="hero wrap"><div className="hero-copy"><div className="eyebrow"><span className="pulse"/> مساحة تطوير موحّدة</div><h1>حوّل فكرتك إلى<br/><span className="gradient-text">مشروع حقيقي.</span></h1><p className="hero-lead">TOIRAQI منصة تساعدك على إنشاء مشاريع الويب وإدارتها وتطويرها باستمرار — بدون ما تبدأ من الصفر بكل تحديث.</p><div className="hero-actions"><Link className="button" href="/builder">ابدأ بناء مشروعك <span>↗</span></Link><Link className="text-link" href="/templates">استكشف القوالب <span>←</span></Link></div><div className="hero-proof"><span className="proof-dot"/> مشروعك يبقى ضمن مساحة عمل واحدة <span className="proof-sep">•</span> تحكم كامل بالتحديثات</div></div>
+  <div className="hero-art" aria-label="تصميم ثلاثي الأبعاد تجريدي"><div className="orb orb-one"/><div className="orb orb-two"/><div className="glass-panel"><div className="panel-top"><i/><i/><i/><span>TOIRAQI / WORKSPACE</span></div><div className="panel-content"><div className="panel-sidebar"><b/><b/><b/><b/></div><div className="panel-main"><div className="panel-line wide"/><div className="panel-line"/><div className="panel-cards"><div/><div/><div/></div><div className="panel-code"><span/><span/><span/><span/></div></div></div><div className="floating-tag tag-a">✦ تطوير مستمر</div><div className="floating-tag tag-b">01 / مشروعك</div></div></div></section>
+  <section className="stats wrap"><div><strong>01</strong><span>مساحة عمل موحّدة</span></div><div><strong>∞</strong><span>تحديثات على نفس المشروع</span></div><div><strong>3D</strong><span>تجربة تصميم حديثة</span></div></section>
+  <section className="section wrap" id="how"><div className="section-heading"><span className="eyebrow">طريقة العمل</span><h2>من الفكرة إلى التطوير، <span className="gradient-text">بخطوات واضحة.</span></h2><p>كل شيء يبدأ بمشروع واحد، وكل تحديث لاحق يرجع لنفس المشروع.</p></div><div className="feature-grid">{features.map(([n,t,d])=><article className="feature-card" key={n}><span className="feature-number">{n}</span><h3>{t}</h3><p>{d}</p></article>)}</div></section>
+  <section className="cta wrap"><div><span className="eyebrow">جاهز تبدأ؟</span><h2>خلّ فكرتك تاخذ شكلها الأول.</h2><p>ابدأ بوصف بسيط، وبعدها طوّر مشروعك خطوة بخطوة.</p></div><Link className="button" href="/builder">افتح منشئ المشاريع <span>↗</span></Link></section>
+</main>; }

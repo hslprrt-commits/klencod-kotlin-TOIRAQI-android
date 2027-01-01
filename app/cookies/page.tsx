@@ -1,0 +1,2 @@
+import { legalUpdated } from "@/lib/site";
+export default function Cookies(){return <main className="legal-page wrap"><span className="eyebrow">LEGAL / COOKIES</span><h1>سياسة ملفات الارتباط</h1><p className="legal-updated">آخر تحديث: {legalUpdated}</p><h2>ملفات الارتباط الضرورية</h2><p>نستخدم ملفات ارتباط لتسجيل الدخول والمحافظة على الجلسة فقط. لا توجد تحليلات أو إعلانات.</p><p className="legal-warning">هذه مسودة، ويجب تحديثها بعد مراجعة ملفات الارتباط الفعلية وأدوات الاستضافة والخدمات المضافة.</p></main>}
